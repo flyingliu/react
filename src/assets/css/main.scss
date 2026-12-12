@@ -200,6 +200,7 @@ $c: #395260;
   .main {
     height: 100vh;
     overflow-y: auto;
+    flex: auto;
   }
 
   .aside {
@@ -208,8 +209,7 @@ $c: #395260;
     padding: 20px;
     box-sizing: border-box;
     overflow: auto;
-    flex: auto;
-    min-width: 400px;
+    width: 400px;
   }
 }
 
